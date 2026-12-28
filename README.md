@@ -279,7 +279,9 @@ pdf_to_markdown/
 
 ## ライセンス
 
-このプロジェクトはオープンソースです。
+[MIT License](LICENSE)
+
+表の抽出と変換の処理の一部は、[RAG用にPDFをMarkdownに変換する（Qiita、vko さん）](https://qiita.com/vko/items/04fb0756abd89dff8573)のコードを基にしています。
 
 ## 今後の拡張予定
 
